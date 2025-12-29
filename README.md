@@ -1,0 +1,1 @@
+go onto code, copy the http url and then download vs code, from vs code, click git clone and then paste the url, then add the repo to your local computer. Then u can start coding. ONLY ADD BRANCHES, never add code to main branch
